@@ -23,14 +23,9 @@ Computer Engineering student at NTU, mostly working on FPGAs, networking and Lin
 |---|---|
 | [AS02MC04-BSP](https://github.com/yeoshuyi/AS02MC04-BSP) | Board support package for a retired Alibaba Cloud FPGA NIC: pinout, build scripts, 10G/25G Ethernet and PCIe examples |
 | [SoupBinEngine](https://github.com/yeoshuyi/SoupBinEngine) | Tick-to-trade engine for SGX derivatives on the same card, built on a cut-through 10G MAC/PCS (in progress) |
-| Image convolution over GigE Vision | Streaming 3x3 image filters on an FPGA that start returning pixels as soon as they arrive (no public repo) |
-| EtherCAT master in hardware | An FPGA EtherCAT master that drives a servo drive without a CPU (no public repo) |
+| Image convolution over GigE Vision | Streaming 3x3 image filters on an FPGA that start returning pixels as soon as they arrive |
+| EtherCAT master in hardware | An FPGA EtherCAT master that drives a servo drive without a CPU |
 | [6M-baud UART bridge](https://github.com/yeoshuyi/Custom-6M-Baud-UART-with-Speculative-FIFO) | My first FPGA project, a fast UART with a speculative FIFO. Rough, but it's how I got into this |
-
-**Hardware security and verification**
-
-| Project | What it is |
-|---|---|
 | [AsconCAN](https://github.com/yeoshuyi/AsconCAN) | Ascon and AES-GCM encryption cores for CAN XL, compared on a Spartan-7 (URECA) |
 | [VeriFloat](https://github.com/yeoshuyi/VeriFloat) | Bit-accurate models of custom number formats for checking arithmetic hardware, on PyPI |
 
@@ -45,7 +40,7 @@ Computer Engineering student at NTU, mostly working on FPGAs, networking and Lin
 
 | Project | What it is |
 |---|---|
-| [Binary-Braille](https://github.com/yeoshuyi/Binary-Braille) | A wearable that turns speech and warning sounds into Braille and vibration, for deaf-blind users (team competition entry) |
+| [Binary-Braille](https://github.com/yeoshuyi/Binary-Braille) | A wearable that turns speech and warning sounds into Braille and vibration |
 | [RestaurantRush](https://github.com/yeoshuyi/RestaurantRush) | A turn-based restaurant game in Java, written for a course |
 
 ### Tools I use
